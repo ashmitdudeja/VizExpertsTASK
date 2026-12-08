@@ -1,0 +1,569 @@
+{
+  "summary": {
+    "global_shift": [
+      8,
+      0
+    ],
+    "total_parts_in_json": 32,
+    "visible_in_cad": 8,
+    "present_count": 6,
+    "absent_count": 2,
+    "occluded_count": 24
+  },
+  "parts": [
+    {
+      "stencil_value": 1,
+      "name": "Side cover 2",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 0,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 2,
+      "name": "Side cover-1",
+      "status": "PRESENT",
+      "role": "STRUCTURAL",
+      "confidence": 0.8961,
+      "raw_pixels": 543870,
+      "visible_pixels": 543866,
+      "cad_bbox": [
+        622,
+        1038,
+        1319,
+        1914
+      ],
+      "aligned_bbox": [
+        630,
+        1038,
+        1327,
+        1914
+      ],
+      "local_shift": [
+        8,
+        0
+      ],
+      "metrics": {
+        "boundary_edge_recall": 0.8961
+      }
+    },
+    {
+      "stencil_value": 3,
+      "name": "Large_washer-2",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 0,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 4,
+      "name": "Large_washer-3",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 40,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 5,
+      "name": "Large_washer-4",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 37,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 6,
+      "name": "Large_washer-5",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 0,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 7,
+      "name": "Large_washer-1",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 58,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 8,
+      "name": "Small_Washer_2",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 1513,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 9,
+      "name": "Small_Washer_1",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 1000,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 10,
+      "name": "Nuts_M10_5",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 0,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 11,
+      "name": "Nuts_M10_4",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 24,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 12,
+      "name": "Nuts_M10_3",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 0,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 13,
+      "name": "Nuts_M10_2",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 0,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 14,
+      "name": "Nuts_M10_1",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 60,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 15,
+      "name": "Bolts_M10_5",
+      "status": "PRESENT",
+      "role": "SILHOUETTE",
+      "confidence": 0.8131,
+      "raw_pixels": 4292,
+      "visible_pixels": 4071,
+      "cad_bbox": [
+        1332,
+        548,
+        1467,
+        584
+      ],
+      "aligned_bbox": [
+        1334,
+        556,
+        1469,
+        592
+      ],
+      "local_shift": [
+        2,
+        8
+      ],
+      "metrics": {
+        "cad_edge_recall": 0.7946,
+        "interior_edge_cos": 0.7041,
+        "interior_dyn_range": 166.1,
+        "chroma_median": 11.0
+      }
+    },
+    {
+      "stencil_value": 16,
+      "name": "Bolts_M10_4",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 1746,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 17,
+      "name": "Bolts_M10_3",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 787,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 18,
+      "name": "Bolts_M10_2",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 0,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 19,
+      "name": "Bolts_M10_1",
+      "status": "PRESENT",
+      "role": "SILHOUETTE",
+      "confidence": 0.85,
+      "raw_pixels": 4752,
+      "visible_pixels": 4704,
+      "cad_bbox": [
+        413,
+        505,
+        558,
+        545
+      ],
+      "aligned_bbox": [
+        437,
+        503,
+        582,
+        543
+      ],
+      "local_shift": [
+        24,
+        -2
+      ],
+      "metrics": {
+        "cad_edge_recall": 0.7996,
+        "interior_edge_cos": 0.8412,
+        "interior_dyn_range": 130.78,
+        "chroma_median": 9.0
+      }
+    },
+    {
+      "stencil_value": 20,
+      "name": "Nuts_M8_6",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 0,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 21,
+      "name": "Nuts_M8_5",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 66,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 22,
+      "name": "Nuts_M8_4",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 122,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 23,
+      "name": "Nuts_M8_3",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 129,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 24,
+      "name": "Nuts_M8_2",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 2267,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 25,
+      "name": "Nuts_M8_1",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 30,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 26,
+      "name": "Bolts_M8_6",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 0,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 27,
+      "name": "Bolts_M8_5",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 0,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 28,
+      "name": "Bolts_M8_4",
+      "status": "PRESENT",
+      "role": "MOUNTED",
+      "confidence": 0.9542,
+      "raw_pixels": 11937,
+      "visible_pixels": 11898,
+      "cad_bbox": [
+        1167,
+        1080,
+        1301,
+        1195
+      ],
+      "aligned_bbox": [
+        1175,
+        1078,
+        1309,
+        1193
+      ],
+      "local_shift": [
+        8,
+        -2
+      ],
+      "metrics": {
+        "cad_edge_recall": 0.9713,
+        "interior_edge_cos": 0.8798,
+        "interior_dyn_range": 67.59,
+        "chroma_median": 14.0
+      }
+    },
+    {
+      "stencil_value": 29,
+      "name": "Bolts_M8_3",
+      "status": "PRESENT",
+      "role": "MOUNTED",
+      "confidence": 0.925,
+      "raw_pixels": 11617,
+      "visible_pixels": 11576,
+      "cad_bbox": [
+        1164,
+        1753,
+        1294,
+        1871
+      ],
+      "aligned_bbox": [
+        1174,
+        1745,
+        1304,
+        1863
+      ],
+      "local_shift": [
+        10,
+        -8
+      ],
+      "metrics": {
+        "cad_edge_recall": 0.937,
+        "interior_edge_cos": 0.8387,
+        "interior_dyn_range": 85.51,
+        "chroma_median": 9.0
+      }
+    },
+    {
+      "stencil_value": 30,
+      "name": "Bolts_M8_2",
+      "status": "ABSENT",
+      "role": "MOUNTED",
+      "confidence": 0.513,
+      "raw_pixels": 12172,
+      "visible_pixels": 12167,
+      "cad_bbox": [
+        651,
+        1073,
+        786,
+        1192
+      ],
+      "aligned_bbox": [
+        661,
+        1067,
+        796,
+        1186
+      ],
+      "local_shift": [
+        10,
+        -6
+      ],
+      "metrics": {
+        "cad_edge_recall": 0.3813,
+        "interior_edge_cos": 0.7772,
+        "interior_dyn_range": 29.98,
+        "chroma_median": 5.0
+      }
+    },
+    {
+      "stencil_value": 31,
+      "name": "Bolts_M8_1",
+      "status": "ABSENT",
+      "role": "MOUNTED",
+      "confidence": 0.5634,
+      "raw_pixels": 12333,
+      "visible_pixels": 12329,
+      "cad_bbox": [
+        658,
+        1766,
+        791,
+        1888
+      ],
+      "aligned_bbox": [
+        674,
+        1758,
+        807,
+        1880
+      ],
+      "local_shift": [
+        16,
+        -8
+      ],
+      "metrics": {
+        "cad_edge_recall": 0.3752,
+        "interior_edge_cos": 0.8468,
+        "interior_dyn_range": 39.97,
+        "chroma_median": 6.0
+      }
+    },
+    {
+      "stencil_value": 32,
+      "name": "Box",
+      "status": "PRESENT",
+      "role": "STRUCTURAL",
+      "confidence": 0.9661,
+      "raw_pixels": 1683406,
+      "visible_pixels": 1683398,
+      "cad_bbox": [
+        288,
+        535,
+        1611,
+        2371
+      ],
+      "aligned_bbox": [
+        296,
+        535,
+        1619,
+        2371
+      ],
+      "local_shift": [
+        8,
+        0
+      ],
+      "metrics": {
+        "boundary_edge_recall": 0.9661
+      }
+    }
+  ]
+}

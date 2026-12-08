@@ -1,0 +1,91 @@
+{
+  "TC1_BG_00": {
+    "summary": {
+      "global_shift": [
+        0,
+        -4
+      ],
+      "total_parts_in_json": 32,
+      "visible_in_cad": 14,
+      "present_count": 13,
+      "absent_count": 1,
+      "occluded_count": 18
+    },
+    "absent_parts": [
+      "hex nut style 1 gradeab_iso-7_BRep_1.003"
+    ],
+    "runtime_sec": 6.77
+  },
+  "TC1_TestImage": {
+    "summary": {
+      "global_shift": [
+        0,
+        -4
+      ],
+      "total_parts_in_json": 32,
+      "visible_in_cad": 14,
+      "present_count": 11,
+      "absent_count": 3,
+      "occluded_count": 18
+    },
+    "absent_parts": [
+      "large_washer_1",
+      "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "hex nut style 1 gradeab_iso-7_BRep_1.003"
+    ],
+    "runtime_sec": 5.94
+  },
+  "TC1_TestImage2": {
+    "summary": {
+      "global_shift": [
+        0,
+        -4
+      ],
+      "total_parts_in_json": 32,
+      "visible_in_cad": 14,
+      "present_count": 13,
+      "absent_count": 1,
+      "occluded_count": 18
+    },
+    "absent_parts": [
+      "hex nut style 1 gradeab_iso-7_BRep_1.003"
+    ],
+    "runtime_sec": 5.48
+  },
+  "TC1_TestImage3": {
+    "summary": {
+      "global_shift": [
+        0,
+        -4
+      ],
+      "total_parts_in_json": 32,
+      "visible_in_cad": 14,
+      "present_count": 12,
+      "absent_count": 2,
+      "occluded_count": 18
+    },
+    "absent_parts": [
+      "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "hex nut style 1 gradeab_iso-7_BRep_1.003"
+    ],
+    "runtime_sec": 6.0
+  },
+  "TC2_BG_00": {
+    "summary": {
+      "global_shift": [
+        8,
+        0
+      ],
+      "total_parts_in_json": 32,
+      "visible_in_cad": 8,
+      "present_count": 6,
+      "absent_count": 2,
+      "occluded_count": 24
+    },
+    "absent_parts": [
+      "Bolts_M8_2",
+      "Bolts_M8_1"
+    ],
+    "runtime_sec": 3.56
+  }
+}
