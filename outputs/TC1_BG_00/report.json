@@ -1,0 +1,680 @@
+{
+  "summary": {
+    "global_shift": [
+      0,
+      -4
+    ],
+    "total_parts_in_json": 32,
+    "visible_in_cad": 14,
+    "present_count": 13,
+    "absent_count": 1,
+    "occluded_count": 18
+  },
+  "parts": [
+    {
+      "stencil_value": 1,
+      "name": "side_cover",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 4333,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 2,
+      "name": "box",
+      "status": "PRESENT",
+      "role": "STRUCTURAL",
+      "confidence": 0.9762,
+      "raw_pixels": 2672169,
+      "visible_pixels": 2672133,
+      "cad_bbox": [
+        193,
+        1254,
+        2120,
+        3074
+      ],
+      "aligned_bbox": [
+        193,
+        1250,
+        2120,
+        3070
+      ],
+      "local_shift": [
+        0,
+        -4
+      ],
+      "metrics": {
+        "boundary_edge_recall": 0.9762
+      }
+    },
+    {
+      "stencil_value": 3,
+      "name": "slanted_plate",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 358,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 4,
+      "name": "small_washer_2",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 700,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 5,
+      "name": "small_washer_1",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 531,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 6,
+      "name": "large_washer_5",
+      "status": "PRESENT",
+      "role": "MOUNTED",
+      "confidence": 0.7986,
+      "raw_pixels": 14443,
+      "visible_pixels": 13896,
+      "cad_bbox": [
+        1897,
+        1517,
+        2054,
+        1750
+      ],
+      "aligned_bbox": [
+        1895,
+        1511,
+        2052,
+        1744
+      ],
+      "local_shift": [
+        -2,
+        -6
+      ],
+      "metrics": {
+        "cad_edge_recall": 0.7603,
+        "interior_edge_cos": 0.7218,
+        "interior_dyn_range": 58.61,
+        "chroma_median": 12.0
+      }
+    },
+    {
+      "stencil_value": 7,
+      "name": "large_washer_4",
+      "status": "PRESENT",
+      "role": "MOUNTED",
+      "confidence": 0.7688,
+      "raw_pixels": 25535,
+      "visible_pixels": 25226,
+      "cad_bbox": [
+        919,
+        1405,
+        1175,
+        1688
+      ],
+      "aligned_bbox": [
+        919,
+        1399,
+        1175,
+        1682
+      ],
+      "local_shift": [
+        0,
+        -6
+      ],
+      "metrics": {
+        "cad_edge_recall": 0.7322,
+        "interior_edge_cos": 0.6641,
+        "interior_dyn_range": 77.26,
+        "chroma_median": 13.0
+      }
+    },
+    {
+      "stencil_value": 8,
+      "name": "large_washer_3",
+      "status": "PRESENT",
+      "role": "MOUNTED",
+      "confidence": 0.8365,
+      "raw_pixels": 12775,
+      "visible_pixels": 12503,
+      "cad_bbox": [
+        1851,
+        2553,
+        2021,
+        2781
+      ],
+      "aligned_bbox": [
+        1849,
+        2549,
+        2019,
+        2777
+      ],
+      "local_shift": [
+        -2,
+        -4
+      ],
+      "metrics": {
+        "cad_edge_recall": 0.8297,
+        "interior_edge_cos": 0.7205,
+        "interior_dyn_range": 81.35,
+        "chroma_median": 11.0
+      }
+    },
+    {
+      "stencil_value": 9,
+      "name": "large_washer_2",
+      "status": "PRESENT",
+      "role": "MOUNTED",
+      "confidence": 0.8079,
+      "raw_pixels": 17200,
+      "visible_pixels": 17044,
+      "cad_bbox": [
+        1433,
+        2040,
+        1639,
+        2290
+      ],
+      "aligned_bbox": [
+        1431,
+        2036,
+        1637,
+        2286
+      ],
+      "local_shift": [
+        -2,
+        -4
+      ],
+      "metrics": {
+        "cad_edge_recall": 0.7931,
+        "interior_edge_cos": 0.6867,
+        "interior_dyn_range": 90.89,
+        "chroma_median": 13.0
+      }
+    },
+    {
+      "stencil_value": 10,
+      "name": "large_washer_1",
+      "status": "PRESENT",
+      "role": "MOUNTED",
+      "confidence": 0.8384,
+      "raw_pixels": 23418,
+      "visible_pixels": 23351,
+      "cad_bbox": [
+        879,
+        2658,
+        1133,
+        2934
+      ],
+      "aligned_bbox": [
+        881,
+        2656,
+        1135,
+        2932
+      ],
+      "local_shift": [
+        2,
+        -2
+      ],
+      "metrics": {
+        "cad_edge_recall": 0.8535,
+        "interior_edge_cos": 0.6759,
+        "interior_dyn_range": 69.74,
+        "chroma_median": 11.0
+      }
+    },
+    {
+      "stencil_value": 11,
+      "name": "M10_nuts_5",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 291,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 12,
+      "name": "M10_nuts_4",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 211,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 13,
+      "name": "M10_nuts_3",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 199,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 14,
+      "name": "M10_nuts_2",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 72,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 15,
+      "name": "M10_nuts_1",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 105,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 16,
+      "name": "M8_nuts_3",
+      "status": "PRESENT",
+      "role": "MOUNTED",
+      "confidence": 0.7922,
+      "raw_pixels": 6916,
+      "visible_pixels": 6461,
+      "cad_bbox": [
+        634,
+        2577,
+        744,
+        2647
+      ],
+      "aligned_bbox": [
+        638,
+        2571,
+        748,
+        2641
+      ],
+      "local_shift": [
+        4,
+        -6
+      ],
+      "metrics": {
+        "cad_edge_recall": 0.7527,
+        "interior_edge_cos": 0.7128,
+        "interior_dyn_range": 74.87,
+        "chroma_median": 20.0
+      }
+    },
+    {
+      "stencil_value": 17,
+      "name": "M8_nuts_6",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 267,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 18,
+      "name": "M8_nuts_5",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 114,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 19,
+      "name": "M8_nuts_4",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 84,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 20,
+      "name": "M8_nuts_1",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 394,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 21,
+      "name": "M8_nuts_2",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 109,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 22,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "status": "PRESENT",
+      "role": "MOUNTED",
+      "confidence": 0.8208,
+      "raw_pixels": 20258,
+      "visible_pixels": 20254,
+      "cad_bbox": [
+        1883,
+        2589,
+        2041,
+        2761
+      ],
+      "aligned_bbox": [
+        1879,
+        2587,
+        2037,
+        2759
+      ],
+      "local_shift": [
+        -4,
+        -2
+      ],
+      "metrics": {
+        "cad_edge_recall": 0.8352,
+        "interior_edge_cos": 0.6456,
+        "interior_dyn_range": 109.98,
+        "chroma_median": 12.0
+      }
+    },
+    {
+      "stencil_value": 23,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "status": "PRESENT",
+      "role": "MOUNTED",
+      "confidence": 0.8192,
+      "raw_pixels": 24811,
+      "visible_pixels": 24805,
+      "cad_bbox": [
+        1471,
+        2080,
+        1652,
+        2259
+      ],
+      "aligned_bbox": [
+        1471,
+        2074,
+        1652,
+        2253
+      ],
+      "local_shift": [
+        0,
+        -6
+      ],
+      "metrics": {
+        "cad_edge_recall": 0.8289,
+        "interior_edge_cos": 0.6532,
+        "interior_dyn_range": 100.39,
+        "chroma_median": 7.0
+      }
+    },
+    {
+      "stencil_value": 24,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "status": "PRESENT",
+      "role": "MOUNTED",
+      "confidence": 0.8339,
+      "raw_pixels": 30763,
+      "visible_pixels": 30681,
+      "cad_bbox": [
+        931,
+        2698,
+        1123,
+        2915
+      ],
+      "aligned_bbox": [
+        929,
+        2696,
+        1121,
+        2913
+      ],
+      "local_shift": [
+        -2,
+        -2
+      ],
+      "metrics": {
+        "cad_edge_recall": 0.852,
+        "interior_edge_cos": 0.6609,
+        "interior_dyn_range": 89.42,
+        "chroma_median": 7.0
+      }
+    },
+    {
+      "stencil_value": 25,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "status": "PRESENT",
+      "role": "MOUNTED",
+      "confidence": 0.7919,
+      "raw_pixels": 31493,
+      "visible_pixels": 31492,
+      "cad_bbox": [
+        962,
+        1450,
+        1174,
+        1640
+      ],
+      "aligned_bbox": [
+        962,
+        1446,
+        1174,
+        1636
+      ],
+      "local_shift": [
+        0,
+        -4
+      ],
+      "metrics": {
+        "cad_edge_recall": 0.7817,
+        "interior_edge_cos": 0.6479,
+        "interior_dyn_range": 68.79,
+        "chroma_median": 14.0
+      }
+    },
+    {
+      "stencil_value": 26,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "status": "PRESENT",
+      "role": "MOUNTED",
+      "confidence": 0.8276,
+      "raw_pixels": 20102,
+      "visible_pixels": 20096,
+      "cad_bbox": [
+        1931,
+        1555,
+        2090,
+        1711
+      ],
+      "aligned_bbox": [
+        1931,
+        1549,
+        2090,
+        1705
+      ],
+      "local_shift": [
+        0,
+        -6
+      ],
+      "metrics": {
+        "cad_edge_recall": 0.8398,
+        "interior_edge_cos": 0.6629,
+        "interior_dyn_range": 63.81,
+        "chroma_median": 10.0
+      }
+    },
+    {
+      "stencil_value": 27,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "status": "ABSENT",
+      "role": "SILHOUETTE",
+      "confidence": 0.3091,
+      "raw_pixels": 3107,
+      "visible_pixels": 3100,
+      "cad_bbox": [
+        889,
+        1244,
+        1019,
+        1279
+      ],
+      "aligned_bbox": [
+        901,
+        1250,
+        1031,
+        1285
+      ],
+      "local_shift": [
+        12,
+        6
+      ],
+      "metrics": {
+        "cad_edge_recall": 0.7761,
+        "interior_edge_cos": 0.5836,
+        "interior_dyn_range": 148.76,
+        "chroma_median": 36.0
+      }
+    },
+    {
+      "stencil_value": 28,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 18,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 29,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 0,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 30,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 0,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 31,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+      "status": "OCCLUDED_IN_CAD",
+      "role": "OCCLUDED",
+      "confidence": 0.0,
+      "raw_pixels": 0,
+      "visible_pixels": 0,
+      "cad_bbox": null,
+      "aligned_bbox": null,
+      "local_shift": null,
+      "metrics": {}
+    },
+    {
+      "stencil_value": 32,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "status": "PRESENT",
+      "role": "MOUNTED",
+      "confidence": 0.8804,
+      "raw_pixels": 5565,
+      "visible_pixels": 5528,
+      "cad_bbox": [
+        660,
+        2494,
+        723,
+        2590
+      ],
+      "aligned_bbox": [
+        662,
+        2490,
+        725,
+        2586
+      ],
+      "local_shift": [
+        2,
+        -4
+      ],
+      "metrics": {
+        "cad_edge_recall": 0.996,
+        "interior_edge_cos": 0.5303,
+        "interior_dyn_range": 132.12,
+        "chroma_median": 18.0
+      }
+    }
+  ]
+}
